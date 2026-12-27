@@ -1,0 +1,4 @@
+numpy>=1.23
+pandas>=1.5
+scikit-learn>=1.0      # MinMaxScaler(clip=True) needs >= 0.24; joblib is installed with it
+openpyxl>=3.0          # only needed to read .xlsx files (optional)
